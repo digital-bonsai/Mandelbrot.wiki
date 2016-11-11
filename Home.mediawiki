@@ -1,0 +1,13 @@
+Welcome to the Mandelbrot wiki!
+
+A project for experimentation of GitHub and HTML 5.
+
+Features to add
+1. Reset to work
+1. Allow selection of a zone
+1. Go back through stack of sets
+1. Use animation sparingly - when redrawing or applying selection only
+1. Consider better transitions when a selection has been made
+1. Consider different colour schemes
+1. Allow blur to improve performance
+1. Allow downloads of images
