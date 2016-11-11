@@ -1,6 +1,6 @@
-Welcome to the Mandelbrot wiki!
+Mandelbrot wiki!
 
-A project for experimentation of GitHub and HTML 5.
+A project for experimentation of GitHub and HTML 5. Use the Mandelbrot set
 
 Features to add
 1. Reset to work
